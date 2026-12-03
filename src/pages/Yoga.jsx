@@ -28,6 +28,7 @@ import {
 } from "lucide-react";
 import SectionHeader from "../components/SectionHeader";
 import CertifiedInstructorSection from "../components/CertifiedInstructorSection";
+import WhatYouWillLearnSection from "../components/WhatYouWillLearnSection";
 import { TraditionalMandala, FloatingLeaf } from "../components/BotanicalElements";
 import { BRAND_INFO, getYogaClassDetails, getInstructorProfile, getYogaPrograms } from "../data/siteData";
 import { useLanguage } from "../context/LanguageContext";
@@ -507,6 +508,9 @@ _Namaste Master Abhinandan! I would like to join the upcoming batch._`;
           </div>
         </div>
       </section>
+
+      {/* ===================== SECTION: WHAT YOU WILL LEARN ===================== */}
+      <WhatYouWillLearnSection />
 
       {/* ===================== SECTION C: INSTRUCTOR PROFILE ===================== */}
       <section className="py-20 bg-forest text-cream relative overflow-hidden">
