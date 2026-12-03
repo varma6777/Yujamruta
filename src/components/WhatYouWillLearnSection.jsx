@@ -1,9 +1,12 @@
 import React, { useEffect, useRef, useState } from "react";
+import { Link } from "react-router-dom";
+import { ArrowRight } from "lucide-react";
 import SectionHeader from "./SectionHeader";
 import { TraditionalMandala } from "./BotanicalElements";
 import { useLanguage } from "../context/LanguageContext";
+import { YOGA_LEARNING_TOPICS } from "../data/yogaLearningData";
 
-const LEARNING_ILLUSTRATIONS = {
+export const LEARNING_ILLUSTRATIONS = {
   handBalance: (
     <svg viewBox="0 0 64 64" fill="none" className="w-9 h-9 sm:w-11 sm:h-11 text-forest-900" aria-hidden="true">
       {/* Ground line */}
@@ -112,73 +115,6 @@ const LEARNING_ILLUSTRATIONS = {
   )
 };
 
-const LEARNING_CATEGORIES = [
-  {
-    id: "hand-balance",
-    iconKey: "handBalance",
-    title: "Hand Balance Training",
-    titleKn: "ಹ್ಯಾಂಡ್ ಬ್ಯಾಲೆನ್ಸ್ ತರಬೇತಿ",
-    subtitle: "Wrist conditioning, core alignment & inversions",
-    subtitleKn: "ಮಣಿಕಟ್ಟು ಬಲವರ್ಧನೆ, ಕೋರ್ ಸ್ಥಿರತೆ ಮತ್ತು ಇನ್ವರ್ಶನ್"
-  },
-  {
-    id: "flexibility",
-    iconKey: "flexibility",
-    title: "Flexibility Development",
-    titleKn: "ನಮ್ಯತೆ ಅಭಿವೃದ್ಧಿ",
-    subtitle: "Safe joint mobility & deep muscle lengthening",
-    subtitleKn: "ಸುರಕ್ಷಿತ ಕೀಲು ಚಲನೆ ಮತ್ತು ಸ್ನಾಯುಗಳ ನಮ್ಯತೆ"
-  },
-  {
-    id: "body-control",
-    iconKey: "bodyControl",
-    title: "Body Control",
-    titleKn: "ದೇಹ ನಿಯಂತ್ರಣ",
-    subtitle: "Neuromuscular stability & graceful posture flow",
-    subtitleKn: "ದೇಹದ ಸಮತೋಲನ ಮತ್ತು ಸ್ಥಿರ ಆಸನ ನಿಯಂತ್ರಣ"
-  },
-  {
-    id: "breathing-control",
-    iconKey: "breathingControl",
-    title: "Breathing Control",
-    titleKn: "ಶ್ವಾಸ ನಿಯಂತ್ರಣ",
-    subtitle: "Diaphragmatic rhythm & calm nervous balance",
-    subtitleKn: "ಲಯಬದ್ಧ ಉಸಿರಾಟ ಮತ್ತು ಮನಸ್ಸಿನ ಶಾಂತತೆ"
-  },
-  {
-    id: "handstand-bailout",
-    iconKey: "bailout",
-    title: "Handstand Bailout Techniques",
-    titleKn: "ಹ್ಯಾಂಡ್‌ಸ್ಟ್ಯಾಂಡ್ ಸುರಕ್ಷಿತ ನಿರ್ಗಮನ",
-    subtitle: "Fearless cartwheel exits & safe landing drills",
-    subtitleKn: "ಭಯರಹಿತ ಮತ್ತು ಸುರಕ್ಷಿತವಾಗಿ ಕೆಳಗಿಳಿಯುವ ತಂತ್ರಗಳು"
-  },
-  {
-    id: "pranayama",
-    iconKey: "pranayama",
-    title: "Pranayama",
-    titleKn: "ಪ್ರಾಣಾಯಾಮ",
-    subtitle: "Classical Nadi Shodhana, Bhramari & pranic vitality",
-    subtitleKn: "ನಾಡಿ ಶೋಧನ, ಭ್ರಮರಿ ಮತ್ತು ಪ್ರಾಣಶಕ್ತಿ ವರ್ಧನೆ"
-  },
-  {
-    id: "yoga-theory",
-    iconKey: "yogaTheory",
-    title: "Yoga Theory",
-    titleKn: "ಯೋಗ ಸಿದ್ಧಾಂತ",
-    subtitle: "Ashtanga philosophy, anatomy & mindful living",
-    subtitleKn: "ಅಷ್ಟಾಂಗ ಯೋಗ ತತ್ವಶಾಸ್ತ್ರ ಮತ್ತು ಜೀವನಶೈಲಿ"
-  },
-  {
-    id: "beginner-yoga",
-    iconKey: "beginnerYoga",
-    title: "Beginner Yoga",
-    titleKn: "ಆರಂಭಿಕ ಯೋಗ",
-    subtitle: "Gentle foundational asanas & morning sadhana",
-    subtitleKn: "ಸುಲಭ ಮೂಲ ಆಸನಗಳು ಮತ್ತು ದೈನಂದಿನ ಸಾಧನೆ"
-  }
-];
-
 export default function WhatYouWillLearnSection() {
   const { language } = useLanguage();
   const isKn = language === "kn";
@@ -231,11 +167,12 @@ export default function WhatYouWillLearnSection() {
 
         {/* 4-column x 2-row grid on desktop, 2 cards per row on mobile */}
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6">
-          {LEARNING_CATEGORIES.map((item, idx) => (
-            <div
+          {YOGA_LEARNING_TOPICS.map((item, idx) => (
+            <Link
               key={item.id}
+              to={`/yoga/${item.id}`}
               style={{ transitionDelay: isVisible ? `${idx * 70}ms` : "0ms" }}
-              className={`group bg-white/95 rounded-2xl sm:rounded-3xl p-4 sm:p-6 border border-honey/25 shadow-soft hover:shadow-elevated hover:border-honey/60 hover:-translate-y-1.5 transition-all duration-500 ease-out flex flex-col items-center text-center ${
+              className={`group bg-white/95 rounded-2xl sm:rounded-3xl p-4 sm:p-6 border border-honey/25 shadow-soft hover:shadow-elevated hover:border-honey/60 hover:-translate-y-1.5 transition-all duration-500 ease-out flex flex-col items-center text-center cursor-pointer ${
                 isVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"
               }`}
             >
@@ -248,10 +185,15 @@ export default function WhatYouWillLearnSection() {
                 {isKn ? item.titleKn : item.title}
               </h3>
 
-              <p className="text-[11px] sm:text-xs text-earth/75 leading-relaxed">
+              <p className="text-[11px] sm:text-xs text-earth/75 leading-relaxed mb-3 flex-grow">
                 {isKn ? item.subtitleKn : item.subtitle}
               </p>
-            </div>
+
+              <span className="inline-flex items-center gap-1 text-[11px] sm:text-xs font-semibold text-forest-800 group-hover:text-honey-dark transition-colors">
+                <span>{isKn ? "ವಿವರ ನೋಡಿ" : "Explore"}</span>
+                <ArrowRight className="w-3.5 h-3.5 group-hover:translate-x-1 transition-transform" />
+              </span>
+            </Link>
           ))}
         </div>
       </div>

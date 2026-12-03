@@ -12,6 +12,7 @@ import { LanguageProvider } from "./context/LanguageContext";
 import Home from "./pages/Home";
 import About from "./pages/About";
 import Yoga from "./pages/Yoga";
+import YogaTopicDetail from "./pages/YogaTopicDetail";
 import Registration from "./pages/Registration";
 import Honey from "./pages/Honey";
 import BuyHoney from "./pages/BuyHoney";
@@ -30,6 +31,7 @@ export default function App() {
                 <Route path="/" element={<Home />} />
                 <Route path="/about" element={<About />} />
                 <Route path="/yoga" element={<Yoga />} />
+                <Route path="/yoga/:topicId" element={<YogaTopicDetail />} />
                 <Route path="/yoga-registration" element={<Registration />} />
                 <Route path="/register" element={<Registration />} />
                 <Route path="/registration" element={<Registration />} />
