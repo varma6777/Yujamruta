@@ -410,37 +410,60 @@ _Namaste Master Abhinandan! I would like to join the upcoming batch._`;
           />
 
           <div className="bg-forest-900/90 rounded-3xl border-2 border-honey/30 shadow-2xl p-6 sm:p-10 lg:p-12 mt-8">
-            <div className="space-y-6 max-w-4xl mx-auto">
-              <div>
-                <h3 className="font-heading text-3xl font-bold text-white mb-1">
-                  {instructor.name}
-                </h3>
-                <p className="text-honey text-sm font-semibold tracking-wider uppercase">
-                  {instructor.role} • {isKn ? "ಎಸ್-ವ್ಯಾಸ ಯೂನಿವರ್ಸಿಟಿ ಪ್ರಮಾಣೀಕೃತ • ರಾಷ್ಟ್ರೀಯ ಯೋಗ ಸ್ಪರ್ಧಿ" : "SVYASA University Certified • Championship Competitor"}
-                </p>
-              </div>
-
-              <p className="text-cream/85 text-sm sm:text-base leading-relaxed">
-                {instructor.bio}
-              </p>
-
-              {/* Key Achievements Grid */}
-              <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
-                {instructor.achievements.map((item, idx) => (
-                  <div key={idx} className="bg-forest-950/60 p-3.5 rounded-xl border border-forest-700/60 flex items-start gap-2.5">
-                    <Award className="w-5 h-5 text-honey shrink-0 mt-0.5" />
-                    <div>
-                      <h4 className="font-heading font-semibold text-white text-xs sm:text-sm">{item.title}</h4>
-                      <p className="text-[11px] text-honey-light">{item.institution}</p>
-                    </div>
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+              
+              {/* Photo */}
+              <div className="lg:col-span-5 relative text-center">
+                <div className="relative inline-block rounded-3xl overflow-hidden border-4 border-honey/40 shadow-elevated w-full max-w-md bg-forest-950">
+                  <img 
+                    src="/assets/images/abhinandhan-championship-2024.jpg" 
+                    alt="Master Abhinandan K K - All India Inter University Yogasana Championship 2024" 
+                    className="w-full h-auto object-contain block"
+                    onError={(e) => {
+                      e.currentTarget.src = "/assets/images/abhinandhan.jpg";
+                    }}
+                  />
+                  <div className="bg-forest-950/95 py-3 px-4 border-t border-honey/25">
+                    <p className="font-heading font-bold text-white text-base">{instructor.name}</p>
+                    <p className="text-honey text-xs">{instructor.role}</p>
                   </div>
-                ))}
+                </div>
               </div>
 
-              {/* Quote */}
-              <div className="p-4 rounded-2xl bg-forest-950/80 border-l-4 border-honey italic text-xs sm:text-sm text-cream/90 font-decorative">
-                "{instructor.quote}"
+              {/* Bio & Achievements */}
+              <div className="lg:col-span-7 space-y-6">
+                <div>
+                  <h3 className="font-heading text-3xl font-bold text-white mb-1">
+                    {instructor.name}
+                  </h3>
+                  <p className="text-honey text-sm font-semibold tracking-wider uppercase">
+                    {isKn ? "ಎಸ್-ವ್ಯಾಸ ಯೂನಿವರ್ಸಿಟಿ ಪ್ರಮಾಣೀಕೃತ • ರಾಷ್ಟ್ರೀಯ ಯೋಗ ಸ್ಪರ್ಧಿ" : "SVYASA University Certified • Championship Competitor"}
+                  </p>
+                </div>
+
+                <p className="text-cream/85 text-sm sm:text-base leading-relaxed">
+                  {instructor.bio}
+                </p>
+
+                {/* Key Achievements Grid */}
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+                  {instructor.achievements.map((item, idx) => (
+                    <div key={idx} className="bg-forest-950/60 p-3.5 rounded-xl border border-forest-700/60 flex items-start gap-2.5">
+                      <Award className="w-5 h-5 text-honey shrink-0 mt-0.5" />
+                      <div>
+                        <h4 className="font-heading font-semibold text-white text-xs sm:text-sm">{item.title}</h4>
+                        <p className="text-[11px] text-honey-light">{item.institution}</p>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+
+                {/* Quote */}
+                <div className="p-4 rounded-2xl bg-forest-950/80 border-l-4 border-honey italic text-xs sm:text-sm text-cream/90 font-decorative">
+                  "{instructor.quote}"
+                </div>
               </div>
+
             </div>
           </div>
         </div>
