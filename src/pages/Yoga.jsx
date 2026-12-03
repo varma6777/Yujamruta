@@ -30,7 +30,7 @@ import SectionHeader from "../components/SectionHeader";
 import CertifiedInstructorSection from "../components/CertifiedInstructorSection";
 import WhatYouWillLearnSection from "../components/WhatYouWillLearnSection";
 import { TraditionalMandala, FloatingLeaf } from "../components/BotanicalElements";
-import { BRAND_INFO, getYogaClassDetails, getInstructorProfile, getYogaPrograms } from "../data/siteData";
+import { BRAND_INFO, getYogaClassDetails, getInstructorProfile } from "../data/siteData";
 import { useLanguage } from "../context/LanguageContext";
 
 export default function Yoga() {
@@ -39,7 +39,6 @@ export default function Yoga() {
 
   const classDetails = getYogaClassDetails(language);
   const instructor = getInstructorProfile(language);
-  const yogaPrograms = getYogaPrograms(language);
 
   // All 11 Form Fields State
   const [formData, setFormData] = useState({
@@ -388,123 +387,6 @@ _Namaste Master Abhinandan! I would like to join the upcoming batch._`;
               </div>
             </div>
 
-          </div>
-        </div>
-      </section>
-
-      {/* ===================== SECTION A: YOGA PROGRAMS ===================== */}
-      <section className="py-20 bg-cream relative">
-        <TraditionalMandala className="absolute top-10 right-10" size={280} />
-
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          <SectionHeader
-            badge={t("yoga_programs_badge")}
-            sanskrit={t("yoga_programs_sanskrit")}
-            title={t("yoga_programs_title")}
-            subtitle={t("yoga_programs_subtitle")}
-          />
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 xl:grid-cols-4 gap-6 mt-10">
-            {yogaPrograms.map((prog) => (
-              <div 
-                key={prog.id}
-                className="bg-white rounded-3xl p-6 border-2 border-honey/25 hover:border-honey shadow-soft hover:shadow-elevated transition-all duration-300 flex flex-col justify-between group transform hover:-translate-y-1 relative"
-              >
-                <div>
-                  {/* Top Bar: Icon + Badge + Intensity */}
-                  <div className="flex items-start justify-between mb-4">
-                    <div className="w-12 h-12 rounded-2xl bg-forest-50 border border-forest-100 flex items-center justify-center group-hover:scale-110 group-hover:bg-honey/15 transition-all shrink-0">
-                      {renderIcon(prog.icon)}
-                    </div>
-                    <div className="flex flex-col items-end gap-1">
-                      <span className="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-honey/15 text-honey-dark border border-honey/30">
-                        {prog.badge}
-                      </span>
-                      <span className="text-[10px] font-semibold text-stone-400">
-                        {prog.intensity}
-                      </span>
-                    </div>
-                  </div>
-
-                  {/* Program Title & Sanskrit */}
-                  <h3 className="font-heading text-xl font-bold text-forest mb-0.5 group-hover:text-honey-dark transition-colors">
-                    {prog.title}
-                  </h3>
-
-                  <p className="text-xs text-honey-dark font-decorative italic mb-2.5">
-                    {prog.sanskrit}
-                  </p>
-
-                  {/* Inspiring Tagline Pill */}
-                  <p className="text-[11px] font-semibold text-forest-800 bg-forest-50/90 px-3 py-1.5 rounded-xl border border-forest-100 mb-3 leading-snug">
-                    "{prog.tagline}"
-                  </p>
-
-                  {/* Detailed Description */}
-                  <p className="text-earth-dark/80 text-xs sm:text-sm leading-relaxed mb-4">
-                    {prog.description}
-                  </p>
-
-                  {/* Key Asanas Covered */}
-                  <div className="mb-4 pt-3 border-t border-stone-100">
-                    <span className="text-[10px] uppercase tracking-wider font-bold text-forest block mb-2">
-                      {t("yoga_asanas_label")}
-                    </span>
-                    <div className="flex flex-wrap gap-1.5">
-                      {prog.asanas && prog.asanas.map((asana, idx) => (
-                        <span 
-                          key={idx}
-                          className="text-[10px] font-medium bg-cream-soft px-2 py-0.5 rounded-md text-forest-900 border border-honey/20"
-                        >
-                          {asana}
-                        </span>
-                      ))}
-                    </div>
-                  </div>
-
-                  {/* Core Health Benefits */}
-                  <div className="mb-4 pt-3 border-t border-stone-100 space-y-1.5">
-                    <span className="text-[10px] uppercase tracking-wider font-bold text-forest block mb-1">
-                      {t("yoga_benefits_label")}
-                    </span>
-                    {prog.benefits && prog.benefits.map((b, idx) => (
-                      <div key={idx} className="flex items-start gap-1.5 text-xs text-earth-dark/85">
-                        <CheckCircle2 className="w-3.5 h-3.5 text-honey shrink-0 mt-0.5" />
-                        <span className="leading-tight">{b}</span>
-                      </div>
-                    ))}
-                  </div>
-
-                  {/* Ideal For Box */}
-                  <div className="p-2.5 rounded-xl bg-stone-50 border border-stone-100 text-[11px] text-stone-600 mb-4">
-                    <strong className="text-forest">{t("yoga_ideal_label")} </strong>
-                    <span>{prog.idealFor}</span>
-                  </div>
-                </div>
-
-                {/* Card Footer: Timing & Enroll CTA */}
-                <div className="pt-3 border-t border-stone-100 space-y-2.5">
-                  <div className="flex items-center justify-between text-xs text-stone-500">
-                    <span className="flex items-center gap-1 font-medium">
-                      <Clock className="w-3.5 h-3.5 text-honey" /> {prog.duration}
-                    </span>
-                    <span className="font-semibold text-forest text-[11px]">
-                      {prog.schedule}
-                    </span>
-                  </div>
-
-                  <button
-                    type="button"
-                    onClick={() => handleSelectProgram(prog.title)}
-                    className="w-full inline-flex items-center justify-center gap-1.5 bg-forest hover:bg-forest-800 text-white group-hover:bg-gradient-to-r group-hover:from-honey group-hover:to-honey-dark group-hover:text-forest-950 font-bold py-2.5 px-3 rounded-xl text-xs transition-all duration-200 shadow-sm hover:shadow-md cursor-pointer active:scale-98"
-                  >
-                    <span>{t("yoga_btn_enroll_card")}</span>
-                    <ArrowRight className="w-3.5 h-3.5" />
-                  </button>
-                </div>
-
-              </div>
-            ))}
           </div>
         </div>
       </section>
