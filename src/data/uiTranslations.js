@@ -53,7 +53,7 @@ export const UI_TRANSLATIONS = {
     home_card1_quote: "\"Reconnect with yourself through mindful yoga, breathing exercises and traditional wellness practices.\"",
     home_card1_f1: "Live 1-hour interactive batches at 6:30 AM (Mon-Fri)",
     home_card1_f2: "Led by SVYASA Certified Master Abhinandan K K",
-    home_card1_f3: "Pranayama, balance mastery, and back therapy",
+    home_card1_f3: "Pranayama and balance mastery",
     home_card1_btn: "Explore Yoga",
 
     home_card2_badge: "100% Raw Forest Honey",
@@ -413,7 +413,7 @@ export const UI_TRANSLATIONS = {
     home_card1_quote: "\"ಸಾಂಪ್ರದಾಯಿಕ ಯೋಗಾಸನ, ಪ್ರಾಣಾಯಾಮ ಮತ್ತು ಆರೋಗ್ಯಕರ ಅಭ್ಯಾಸಗಳ ಮೂಲಕ ನಿಮ್ಮನ್ನು ನೀವು ಅರಿಯಿರಿ.\"",
     home_card1_f1: "ಬೆಳಗ್ಗೆ 6:30ಕ್ಕೆ 1 ಗಂಟೆಯ ನೇರ ಲೈವ್ ತರಗತಿಗಳು (ಸೋಮ-ಶುಕ್ರ)",
     home_card1_f2: "ಎಸ್-ವ್ಯಾಸ ಪ್ರಮಾಣೀಕೃತ ಗುರು ಅಭಿನಂದನ್ ಕೆ ಕೆ ಅವರ ಮಾರ್ಗದರ್ಶನ",
-    home_card1_f3: "ಪ್ರಾಣಾಯಾಮ, ಸಮತೋಲನ ಕೌಶಲ್ಯ ಮತ್ತು ಬೆನ್ನುನೋವಿನ ಚಿಕಿತ್ಸೆ",
+    home_card1_f3: "ಪ್ರಾಣಾಯಾಮ ಮತ್ತು ಸಮತೋಲನ ಕೌಶಲ್ಯ",
     home_card1_btn: "ಯೋಗ ವಿವರ ನೋಡಿ",
 
     home_card2_badge: "100% ಶುದ್ಧ ಕಾಡು ಜೇನುತುಪ್ಪ",
