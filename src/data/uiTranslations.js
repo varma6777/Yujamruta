@@ -62,7 +62,7 @@ export const UI_TRANSLATIONS = {
     home_card2_quote: "\"Experience the natural sweetness of carefully harvested honey, bringing nature's goodness to your everyday life.\"",
     home_card2_f1: "Cold extracted, unpasteurized, and zero added sugar",
     home_card2_f2: "Pollinated by wild bees across diverse medicinal flora",
-    home_card2_f3: "Available in 250g, 500g & 1kg hygienic packs",
+    home_card2_f3: "Available in 250g, 500g & 1kg hygienic bottles",
     home_card2_btn: "Explore Honey",
 
     // Home Page - Origin Teaser
@@ -290,7 +290,7 @@ export const UI_TRANSLATIONS = {
     buy_hero_badge: "Fast Direct Delivery • Western Ghats Pure Honey",
     buy_hero_title: "Buy Pure Raw Honey",
     buy_hero_tagline: "\"Pure Honey. Natural Sweetness. Delivered to Your Doorstep.\"",
-    buy_hero_desc: "Choose from 250g, 500g, or 1kg packs. Cold extracted, unheated, and packed fresh in Thirthahalli, Karnataka.",
+    buy_hero_desc: "Choose from 250g, 500g, or 1kg bottles. Cold extracted, unheated, and packed fresh in Thirthahalli, Karnataka.",
 
     // Contact Page
     contact_hero_badge: "We are Here to Guide Your Health",
@@ -422,7 +422,7 @@ export const UI_TRANSLATIONS = {
     home_card2_quote: "\"ಪಶ್ಚಿಮ ಘಟ್ಟಗಳಿಂದ ಪ್ರೀತಿಯಿಂದ ಸಂಗ್ರಹಿಸಿದ ಜೇನಿನ ನೈಸರ್ಗಿಕ ಮಾಧುರ್ಯ ಮತ್ತು ಆರೋಗ್ಯವನ್ನು ಅನುಭವಿಸಿ.\"",
     home_card2_f1: "ಬಿಸಿ ಮಾಡದೆ ಶೀತ ವಿಧಾನದಲ್ಲಿ ತೆಗೆದದ್ದು, ಕೃತಕ ಸಕ್ಕರೆ ಮುಕ್ತ",
     home_card2_f2: "ಔಷಧೀಯ ಕಾಡು ಹೂವುಗಳಿಂದ ನೈಸರ್ಗಿಕವಾಗಿ ಶೇಖರಿಸಿದ ಮಧು",
-    home_card2_f3: "250ಗ್ರಾಂ, 500ಗ್ರಾಂ ಮತ್ತು 1ಕೆಜಿ ಸ್ವಚ್ಛ ಪ್ಯಾಕ್‌ಗಳಲ್ಲಿ ಲಭ್ಯ",
+    home_card2_f3: "250ಗ್ರಾಂ, 500ಗ್ರಾಂ ಮತ್ತು 1ಕೆಜಿ ಸ್ವಚ್ಛ ಬಾಟಲಿಗಳಲ್ಲಿ ಲಭ್ಯ",
     home_card2_btn: "ಜೇನುತುಪ್ಪ ವಿವರ ನೋಡಿ",
 
     // Home Page - Origin Teaser
@@ -464,7 +464,7 @@ export const UI_TRANSLATIONS = {
     home_honey_preview_badge: "ಶುದ್ಧ ಸಂಗ್ರಹ",
     home_honey_preview_sanskrit: "ಮಧು ವಾತಾ ಋತಾಯತೇ ಮಧು ಕ್ಷರಂತಿ ಸಿಂಧವಃ",
     home_honey_preview_title: "ವಿಶೇಷ ಜೇನುತುಪ್ಪ ಉತ್ಪನ್ನಗಳು",
-    home_honey_preview_subtitle: "ಪಶ್ಚಿಮ ಘಟ್ಟಗಳಲ್ಲಿ ಸಂಗ್ರಹಿಸಿದ 100% ನೈಸರ್ಗಿಕ, ಕಚ್ಚಾ ಕಾಡು ಜೇನುತುಪ್ಪ. ವಿವಿಧ ತೂಕದ ಪ್ಯಾಕ್‌ಗಳಲ್ಲಿ ಲಭ್ಯ.",
+    home_honey_preview_subtitle: "ಪಶ್ಚಿಮ ಘಟ್ಟಗಳಲ್ಲಿ ಸಂಗ್ರಹಿಸಿದ 100% ನೈಸರ್ಗಿಕ, ಕಚ್ಚಾ ಕಾಡು ಜೇನುತುಪ್ಪ. ವಿವಿಧ ತೂಕದ ಬಾಟಲಿಗಳಲ್ಲಿ ಲಭ್ಯ.",
     home_honey_preview_cta: "ನಮ್ಮ ನೈಸರ್ಗಿಕ ಸಂಗ್ರಹ ವಿಧಾನ ಮತ್ತು ಶುದ್ಧತಾ ಮಾನದಂಡಗಳನ್ನು ತಿಳಿಯಿರಿ",
 
     // Home Page - Commitment to Nature
@@ -650,7 +650,7 @@ export const UI_TRANSLATIONS = {
     buy_hero_badge: "ವೇಗದ ಮನೆ ಬಾಗಿಲಿಗೆ ಡೆಲಿವರಿ • ಪಶ್ಚಿಮ ಘಟ್ಟಗಳ ಶುದ್ಧ ಜೇನು",
     buy_hero_title: "ಶುದ್ಧ ಕಚ್ಚಾ ಕಾಡು ಜೇನುತುಪ್ಪ ಖರೀದಿಸಿ",
     buy_hero_tagline: "\"ಶುದ್ಧ ಜೇನುತುಪ್ಪ. ನೈಸರ್ಗಿಕ ಮಾಧುರ್ಯ. ನಿಮ್ಮ ಮನೆ ಬಾಗಿಲಿಗೆ.\"",
-    buy_hero_desc: "250ಗ್ರಾಂ, 500ಗ್ರಾಂ ಅಥವಾ 1ಕೆಜಿ ಪ್ಯಾಕ್‌ಗಳಲ್ಲಿ ಲಭ್ಯ. ಬಿಸಿ ಮಾಡದೆ ಶೀತ ವಿಧಾನದಲ್ಲಿ ತೆಗೆದು ತೀರ್ಥಹಳ್ಳಿಯಿಂದ ನೇರವಾಗಿ ರವಾನೆ.",
+    buy_hero_desc: "250ಗ್ರಾಂ, 500ಗ್ರಾಂ ಅಥವಾ 1ಕೆಜಿ ಬಾಟಲಿಗಳಲ್ಲಿ ಲಭ್ಯ. ಬಿಸಿ ಮಾಡದೆ ಶೀತ ವಿಧಾನದಲ್ಲಿ ತೆಗೆದು ತೀರ್ಥಹಳ್ಳಿಯಿಂದ ನೇರವಾಗಿ ರವಾನೆ.",
 
     // Contact Page
     contact_hero_badge: "ನಿಮ್ಮ ಆರೋಗ್ಯ ಮಾರ್ಗದರ್ಶನಕ್ಕೆ ನಾವಿದ್ದೇವೆ",
