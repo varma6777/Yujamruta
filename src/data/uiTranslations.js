@@ -138,7 +138,7 @@ export const UI_TRANSLATIONS = {
     about_hero_tagline: "\"Balance Your Body. Calm Your Mind. Transform Your Life.\"",
     about_hero_desc: "\"Yujamrutha is inspired by the connection between traditional wellness and nature. Our vision is to encourage healthier living through yoga and natural honey.\"",
     about_hero_yuj: "YUJ = Classical Yoga",
-    about_hero_amrutha: "AMRUTHA = Raw Forest Honey",
+    about_hero_amrutha: "AMRUTHA = Pure Honey",
 
     about_s1_badge: "1. Our Story",
     about_s1_title: "A Blend of Two Sacred Gifts of Nature",
@@ -498,7 +498,7 @@ export const UI_TRANSLATIONS = {
     about_hero_tagline: "\"ದೇಹದ ಸಮತೋಲನ. ಮನಸ್ಸಿನ ಶಾಂತಿ. ಜೀವನದ ಪರಿವರ್ತನೆ.\"",
     about_hero_desc: "\"ಯುಜಾಮೃತವು ಪ್ರಾಚೀನ ಆರೋಗ್ಯ ಪದ್ಧತಿ ಮತ್ತು ಪ್ರಕೃತಿಯ ನಡುವಿನ ಸಂಬಂಧದಿಂದ ಪ್ರೇರಿತವಾಗಿದೆ. ಯೋಗ ಮತ್ತು ನೈಸರ್ಗಿಕ ಜೇನುತುಪ್ಪದ ಮೂಲಕ ಆರೋಗ್ಯಕರ ಜೀವನವನ್ನು ಪ್ರೋತ್ಸಾಹಿಸುವುದು ನಮ್ಮ ಗುರಿ.\"",
     about_hero_yuj: "ಯುಜ್ = ಶಾಸ್ತ್ರೀಯ ಯೋಗ",
-    about_hero_amrutha: "ಅಮೃತ = ಶುದ್ಧ ಕಾಡು ಜೇನುತುಪ್ಪ",
+    about_hero_amrutha: "ಅಮೃತ = ಶುದ್ಧ ಜೇನುತುಪ್ಪ",
 
     about_s1_badge: "1. ನಮ್ಮ ಕಥೆ",
     about_s1_title: "ಪ್ರಕೃತಿಯ ಎರಡು ಪವಿತ್ರ ಕೊಡುಗೆಗಳ ಸಂಗಮ",
