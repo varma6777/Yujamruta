@@ -263,7 +263,7 @@ _Please confirm total with shipping charges and payment details._`;
                         {prod.name}
                       </h3>
                       <p className="text-xs uppercase tracking-wider text-honey-dark font-semibold mb-3">
-                        {isKn ? `ತೂಕ: ${prod.weight} • ಶುದ್ಧ ಗಾಜಿನ ಸೀಸೆ` : `Net Weight: ${prod.weight} • Pure Glass Jar`}
+                        {isKn ? `ತೂಕ: ${prod.weight} • ಶುದ್ಧ ಕಾಡು ಜೇನುತುಪ್ಪ` : `Net Weight: ${prod.weight} • Pure Forest Honey`}
                       </p>
 
                       <p className="text-earth-dark/80 text-sm leading-relaxed mb-6">

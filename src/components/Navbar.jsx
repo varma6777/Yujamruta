@@ -302,7 +302,7 @@ export default function Navbar() {
                       <p className="text-xs font-bold text-white">
                         {language === "kn" ? "ಶುದ್ಧ ಕಾಡು ಜೇನುತುಪ್ಪ ಖರೀದಿಸಿ" : "Buy Raw Forest Honey"}
                       </p>
-                      <p className="text-[10px] text-cream/70">Glass jars • 250g, 500g, 1kg</p>
+                      <p className="text-[10px] text-cream/70">Pure Forest Honey • 250g, 500g, 1kg</p>
                     </div>
                   </div>
                   <ChevronRight className="w-3.5 h-3.5 text-honey" />

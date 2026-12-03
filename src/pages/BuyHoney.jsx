@@ -234,7 +234,7 @@ _Please send order confirmation, shipping timeline, and payment QR code._`;
               <span>{isKn ? "ನಿಮ್ಮ ಜೇನುತುಪ್ಪದ ಅಳತೆ ಆಯ್ಕೆಮಾಡಿ" : "Select Your Honey Package"}</span>
             </div>
             <h2 className="font-heading text-2xl sm:text-3xl lg:text-4xl font-bold text-forest">
-              {isKn ? "ನೈರ್ಮಲ್ಯದ ಗಾಜಿನ ಸೀಸೆಗಳಲ್ಲಿ ತಾಜಾ ಪ್ಯಾಕಿಂಗ್" : "Bottled Fresh in Sanitized Glass Jars"}
+              {isKn ? "ನೈರ್ಮಲ್ಯದ ಆಹಾರ-ದರ್ಜೆಯ ಪ್ಯಾಕಿಂಗ್" : "Packed Fresh in Hygienic Packaging"}
             </h2>
             <p className="text-earth-dark/75 text-xs sm:text-sm max-w-2xl mx-auto mt-2">
               {isKn 

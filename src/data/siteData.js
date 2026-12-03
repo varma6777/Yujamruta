@@ -231,7 +231,7 @@ export const HONEY_PRODUCTS = [
     originalPrice: 400,
     description: "Our signature family jar. Rich amber honey with delicate floral aroma, enzymes, and medicinal forest nectar properties.",
     image: "/assets/images/honey-500g.jpg",
-    features: ["Family Size", "Natural Immunity Booster", "Direct from Araga Apiaries", "Glass Jar Packaging"],
+    features: ["Family Size", "Natural Immunity Booster", "Direct from Araga Apiaries", "Hygienic Packaging"],
     badge: "Bestseller",
     rating: 5.0,
     reviewsCount: 196
@@ -275,9 +275,9 @@ export const HONEY_SOURCING_STEPS = [
   },
   {
     step: "04",
-    title: "Hygienic Glass Packaging",
+    title: "Hygienic Food-Grade Packaging",
     subtitle: "Preserving Golden Purity",
-    desc: "Carefully poured into sanitized food-grade glass jars to preserve taste, aroma, and therapeutic properties without harmful plastic leaching.",
+    desc: "Carefully poured into sanitized food-grade packaging to preserve taste, aroma, and therapeutic properties.",
     icon: "PackageCheck"
   },
   {

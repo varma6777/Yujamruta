@@ -213,7 +213,7 @@ export default function CartDrawer() {
 
               <div className="p-2.5 rounded-xl bg-forest-900 border border-honey/20 text-[11px] text-honey-light flex items-center gap-2">
                 <ShieldCheck className="w-4 h-4 text-honey shrink-0" />
-                <span>{isKn ? "100% ಶುದ್ಧ ಕಾಡು ಜೇನುತುಪ್ಪ • ಸ್ವಚ್ಛ ಗಾಜಿನ ಸೀಸೆಗಳು" : "100% Raw Forest Honey • Sanitized Glass Jars"}</span>
+                <span>{isKn ? "100% ಶುದ್ಧ ಕಾಡು ಜೇನುತುಪ್ಪ • ಸ್ವಚ್ಛ ಪ್ಯಾಕಿಂಗ್" : "100% Raw Forest Honey • Hygienic Packaging"}</span>
               </div>
 
               {/* WhatsApp Checkout Button */}

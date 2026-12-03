@@ -62,7 +62,7 @@ export const UI_TRANSLATIONS = {
     home_card2_quote: "\"Experience the natural sweetness of carefully harvested honey, bringing nature's goodness to your everyday life.\"",
     home_card2_f1: "Cold extracted, unpasteurized, and zero added sugar",
     home_card2_f2: "Pollinated by wild bees across diverse medicinal flora",
-    home_card2_f3: "Available in 250g, 500g & 1kg hygienic glass jars",
+    home_card2_f3: "Available in 250g, 500g & 1kg hygienic packs",
     home_card2_btn: "Explore Honey",
 
     // Home Page - Origin Teaser
@@ -88,8 +88,8 @@ export const UI_TRANSLATIONS = {
     home_why_c3_desc: "Live 6:30 AM online classes 5 days a week. Live camera feedback, individual posture corrections, and warm community motivation.",
     home_why_c4_title: "Ethical Western Ghats Apiary",
     home_why_c4_desc: "Located in Thirthahalli, Shivamogga. We respect bee colonies, harvest only surplus mature combs, and protect our Western Ghats flora.",
-    home_why_c5_title: "Hygienic Glass Packaging",
-    home_why_c5_desc: "We never store or ship honey in low-grade plastics. Sealed in premium food-grade glass jars to preserve the delicate floral notes and antioxidants.",
+    home_why_c5_title: "Hygienic Food-Grade Packaging",
+    home_why_c5_desc: "Sealed in premium food-grade, hygienic packaging to preserve the delicate floral notes and natural antioxidants.",
     home_why_c6_title: "Direct WhatsApp Support",
     home_why_c6_desc: "No robotic call centers. Speak directly with Master Abhinandan for yoga batch guidance, customized health routines, and honey orders.",
 
@@ -104,7 +104,7 @@ export const UI_TRANSLATIONS = {
     home_honey_preview_badge: "Pure Harvest",
     home_honey_preview_sanskrit: "मधु वाता ऋतायते मधु क्षरन्ति सिन्धवः",
     home_honey_preview_title: "Featured Honey Products",
-    home_honey_preview_subtitle: "100% natural, raw, multifloral forest honey harvested in the Western Ghats. Available in convenient glass jars.",
+    home_honey_preview_subtitle: "100% natural, raw, multifloral forest honey harvested in the Western Ghats. Available in convenient pack sizes.",
     home_honey_preview_cta: "Learn about our ethical sourcing and purity standards",
 
     // Home Page - Commitment to Nature
@@ -167,7 +167,7 @@ export const UI_TRANSLATIONS = {
     about_p2_title: "Ahimsa (Harmlessness)",
     about_p2_desc: "Gentle practices that honor the body's natural limits, and ethical beekeeping that never destroys combs or harms bee colonies.",
     about_p3_title: "Saucha (Holistic Cleanliness)",
-    about_p3_desc: "Cleanliness of physical body through asanas, clarity of breath via pranayama, and purity of nutrition in glass jars.",
+    about_p3_desc: "Cleanliness of physical body through asanas, clarity of breath via pranayama, and purity of natural nutrition.",
     about_p4_title: "Seva (Dedicated Service)",
     about_p4_desc: "Approaching every student and customer with deep devotion, personal attention, and affordable, accessible pricing for all.",
 
@@ -194,7 +194,7 @@ export const UI_TRANSLATIONS = {
     about_s6_title: "Our Environmental & Sourcing Commitment",
     about_eco_p1: "Western Ghats Biodiversity: Our hives in Kotikoppa support the natural pollination of ancient forest canopies, teak trees, coffee blooms, and rare medicinal herbs.",
     about_eco_p2: "Zero Harsh Smoke & Zero Chemicals: Honey is extracted with gentle bee brushes without harmful smoke or chemical repellents.",
-    about_eco_p3: "Zero Plastic Leaching: Every drop is bottled in sterilized glass jars, ensuring no microplastics leach into your family's daily nourishment.",
+    about_eco_p3: "Hygienic Food-Grade Packing: Every drop is packed in clean, food-grade containers to preserve purity for your family's daily nourishment.",
 
     // Yoga Page
     yoga_hero_badge: "Live Interactive Sadhana • Monday to Friday",
@@ -253,7 +253,7 @@ export const UI_TRANSLATIONS = {
     honey_hero_badge: "100% Raw • Cold Extracted • Western Ghats",
     honey_hero_title: "Nature's Golden Goodness",
     honey_hero_tagline: "\"Pure Honey. Natural Sweetness. Inspired by Nature.\"",
-    honey_hero_desc: "Experience unheated, pure raw honey directly from Western Ghats forest blooms. Harvested with reverence for bee colonies and sealed in eco-friendly glass jars.",
+    honey_hero_desc: "Experience unheated, pure raw honey directly from Western Ghats forest blooms. Harvested with reverence for bee colonies and packed fresh.",
     honey_btn_view_jars: "View Honey Jars & Prices",
     honey_btn_order_wa: "Order via WhatsApp",
 
@@ -290,7 +290,7 @@ export const UI_TRANSLATIONS = {
     buy_hero_badge: "Fast Direct Delivery • Western Ghats Pure Honey",
     buy_hero_title: "Buy Pure Raw Honey",
     buy_hero_tagline: "\"Pure Honey. Natural Sweetness. Delivered to Your Doorstep.\"",
-    buy_hero_desc: "Choose from 250g, 500g, or 1kg glass jars. Cold extracted, unheated, and packed fresh in Thirthahalli, Karnataka.",
+    buy_hero_desc: "Choose from 250g, 500g, or 1kg packs. Cold extracted, unheated, and packed fresh in Thirthahalli, Karnataka.",
 
     // Contact Page
     contact_hero_badge: "We are Here to Guide Your Health",
@@ -422,7 +422,7 @@ export const UI_TRANSLATIONS = {
     home_card2_quote: "\"ಪಶ್ಚಿಮ ಘಟ್ಟಗಳಿಂದ ಪ್ರೀತಿಯಿಂದ ಸಂಗ್ರಹಿಸಿದ ಜೇನಿನ ನೈಸರ್ಗಿಕ ಮಾಧುರ್ಯ ಮತ್ತು ಆರೋಗ್ಯವನ್ನು ಅನುಭವಿಸಿ.\"",
     home_card2_f1: "ಬಿಸಿ ಮಾಡದೆ ಶೀತ ವಿಧಾನದಲ್ಲಿ ತೆಗೆದದ್ದು, ಕೃತಕ ಸಕ್ಕರೆ ಮುಕ್ತ",
     home_card2_f2: "ಔಷಧೀಯ ಕಾಡು ಹೂವುಗಳಿಂದ ನೈಸರ್ಗಿಕವಾಗಿ ಶೇಖರಿಸಿದ ಮಧು",
-    home_card2_f3: "250ಗ್ರಾಂ, 500ಗ್ರಾಂ ಮತ್ತು 1ಕೆಜಿ ಶುದ್ಧ ಗಾಜಿನ ಸೀಸೆಗಳಲ್ಲಿ ಲಭ್ಯ",
+    home_card2_f3: "250ಗ್ರಾಂ, 500ಗ್ರಾಂ ಮತ್ತು 1ಕೆಜಿ ಸ್ವಚ್ಛ ಪ್ಯಾಕ್‌ಗಳಲ್ಲಿ ಲಭ್ಯ",
     home_card2_btn: "ಜೇನುತುಪ್ಪ ವಿವರ ನೋಡಿ",
 
     // Home Page - Origin Teaser
@@ -448,8 +448,8 @@ export const UI_TRANSLATIONS = {
     home_why_c3_desc: "ವಾರದಲ್ಲಿ 5 ದಿನ ಬೆಳಗ್ಗೆ 6:30ಕ್ಕೆ ಲೈವ್ ತರಗತಿ. ಕ್ಯಾಮೆರಾದಲ್ಲಿ ಭಂಗಿಗಳನ್ನು ಪರಿಶೀಲಿಸಿ ವೈಯಕ್ತಿಕವಾಗಿ ತಿದ್ದಿ ಹೇಳುವ ಕ್ರಮ.",
     home_why_c4_title: "ಪಶ್ಚಿಮ ಘಟ್ಟಗಳ ಪರಿಸರ ಸ್ನೇಹಿ ಜೇನು ಕೃಷಿ",
     home_why_c4_desc: "ಶಿವಮೊಗ್ಗ ಜಿಲ್ಲೆಯ ತೀರ್ಥಹಳ್ಳಿಯಲ್ಲಿದೆ. ಜೇನುನೊಣಗಳನ್ನು ಹಿಂಸಿಸದೆ, ಕೇವಲ ಮಾಗಿದ ಜೇನುತುಂಡುಗಳಿಂದ ಮಾತ್ರ ಸಂಗ್ರಹಿಸಲಾಗುತ್ತದೆ.",
-    home_why_c5_title: "ನೈರ್ಮಲ್ಯದ ಗಾಜಿನ ಪ್ಯಾಕಿಂಗ್",
-    home_why_c5_desc: "ಪ್ಲಾಸ್ಟಿಕ್ ಡಬ್ಬಿಗಳನ್ನು ನಾವು ಬಳಸುವುದಿಲ್ಲ. ಜೇನಿನ ನೈಸರ್ಗಿಕ ಔಷಧೀಯ ಗುಣಗಳನ್ನು ಕಾಪಾಡಲು ಸ್ವಚ್ಛ ಗಾಜಿನ ಸೀಸೆಗಳಲ್ಲಿ ಮಾತ್ರ ಪ್ಯಾಕ್ ಮಾಡಲಾಗುತ್ತದೆ.",
+    home_why_c5_title: "ನೈರ್ಮಲ್ಯದ ಆಹಾರ-ದರ್ಜೆಯ ಪ್ಯಾಕಿಂಗ್",
+    home_why_c5_desc: "ಜೇನಿನ ನೈಸರ್ಗಿಕ ಸುವಾಸನೆ ಮತ್ತು ಔಷಧೀಯ ಗುಣಗಳನ್ನು ಕಾಪಾಡಲು ಸ್ವಚ್ಛ ಆಹಾರ-ದರ್ಜೆಯ ಪ್ಯಾಕಿಂಗ್‌ನಲ್ಲಿ ಮಾತ್ರ ಪ್ಯಾಕ್ ಮಾಡಲಾಗುತ್ತದೆ.",
     home_why_c6_title: "ನೇರ ವಾಟ್ಸಾಪ್ ಬೆಂಬಲ",
     home_why_c6_desc: "ಯಾವುದೇ ರೋಬೋಟ್‌ಗಳಿಲ್ಲ. ಯೋಗ ತರಗತಿ ಮತ್ತು ಜೇನುತುಪ್ಪದ ಮಾಹಿತಿಗಾಗಿ ನೇರವಾಗಿ ಗುರು ಅಭಿನಂದನ್ ಅವರೊಂದಿಗೆ ಮಾತನಾಡಬಹುದು.",
 
@@ -464,7 +464,7 @@ export const UI_TRANSLATIONS = {
     home_honey_preview_badge: "ಶುದ್ಧ ಸಂಗ್ರಹ",
     home_honey_preview_sanskrit: "ಮಧು ವಾತಾ ಋತಾಯತೇ ಮಧು ಕ್ಷರಂತಿ ಸಿಂಧವಃ",
     home_honey_preview_title: "ವಿಶೇಷ ಜೇನುತುಪ್ಪ ಉತ್ಪನ್ನಗಳು",
-    home_honey_preview_subtitle: "ಪಶ್ಚಿಮ ಘಟ್ಟಗಳಲ್ಲಿ ಸಂಗ್ರಹಿಸಿದ 100% ನೈಸರ್ಗಿಕ, ಕಚ್ಚಾ ಕಾಡು ಜೇನುತುಪ್ಪ. ಗಾಜಿನ ಸೀಸೆಗಳಲ್ಲಿ ಲಭ್ಯ.",
+    home_honey_preview_subtitle: "ಪಶ್ಚಿಮ ಘಟ್ಟಗಳಲ್ಲಿ ಸಂಗ್ರಹಿಸಿದ 100% ನೈಸರ್ಗಿಕ, ಕಚ್ಚಾ ಕಾಡು ಜೇನುತುಪ್ಪ. ವಿವಿಧ ತೂಕದ ಪ್ಯಾಕ್‌ಗಳಲ್ಲಿ ಲಭ್ಯ.",
     home_honey_preview_cta: "ನಮ್ಮ ನೈಸರ್ಗಿಕ ಸಂಗ್ರಹ ವಿಧಾನ ಮತ್ತು ಶುದ್ಧತಾ ಮಾನದಂಡಗಳನ್ನು ತಿಳಿಯಿರಿ",
 
     // Home Page - Commitment to Nature
@@ -527,7 +527,7 @@ export const UI_TRANSLATIONS = {
     about_p2_title: "ಅಹಿಂಸಾ (ಜೀವ ರಕ್ಷಣೆ)",
     about_p2_desc: "ದೇಹದ ಮಿತಿಯನ್ನು ಗೌರವಿಸಿ ಯೋಗ ಕಲಿಸುವುದು ಹಾಗೂ ಜೇನುಗೂಡಿಗೆ ಹಾನಿಯಾಗದಂತೆ ಧರ್ಮಬದ್ಧವಾಗಿ ಜೇನು ಶೇಖರಿಸುವುದು.",
     about_p3_title: "ಶೌಚ (ಪರಿಶುದ್ಧತೆ)",
-    about_p3_desc: "ಆಸನಗಳ ಮೂಲಕ ದೇಹದ ನೈರ್ಮಲ್ಯ, ಪ್ರಾಣಾಯಾಮದ ಮೂಲಕ ಶ್ವಾಸದ ಶುದ್ಧಿ ಮತ್ತು ಗಾಜಿನ ಸೀಸೆಯಲ್ಲಿ ರಾಸಾಯನಿಕ ರಹಿತ ಆಹಾರದ ಶುದ್ಧತೆ.",
+    about_p3_desc: "ಆಸನಗಳ ಮೂಲಕ ದೇಹದ ನೈರ್ಮಲ್ಯ, ಪ್ರಾಣಾಯಾಮದ ಮೂಲಕ ಶ್ವಾಸದ ಶುದ್ಧಿ ಮತ್ತು ರಾಸಾಯನಿಕ ರಹಿತ ನೈಸರ್ಗಿಕ ಆಹಾರದ ಶುದ್ಧತೆ.",
     about_p4_title: "ಸೇವಾ (ಸಮರ್ಪಣಾ ಮನೋಭಾವ)",
     about_p4_desc: "ಪ್ರತಿಯೊಬ್ಬ ವಿದ್ಯಾರ್ಥಿ ಮತ್ತು ಗ್ರಾಹಕರನ್ನು ಗೌರವದಿಂದ ಕಾಣುವುದು ಹಾಗೂ ಎಲ್ಲರಿಗೂ ಕೈಗೆಟುಕುವ ದರದಲ್ಲಿ ಆರೋಗ್ಯವನ್ನು ಹಂಚುವುದು.",
 
@@ -554,7 +554,7 @@ export const UI_TRANSLATIONS = {
     about_s6_title: "ನಮ್ಮ ಪರಿಸರ ಮತ್ತು ಗುಣಮಟ್ಟದ ಬದ್ಧತೆ",
     about_eco_p1: "ಪಶ್ಚಿಮ ಘಟ್ಟಗಳ ಜೈವಿಕ ಸಂರಕ್ಷಣೆ: ಕೋಟಿಕೊಪ್ಪದಲ್ಲಿರುವ ನಮ್ಮ ಜೇನುಪೆಟ್ಟಿಗೆಗಳು ಅಪರೂಪದ ಮರಗಳು, ಗಿಡಮೂಲಿಕೆಗಳ ಪರಾಗಸ್ಪರ್ಶಕ್ಕೆ ನೆರವಾಗುತ್ತವೆ.",
     about_eco_p2: "ಹೊಗೆ ಮತ್ತು ರಾಸಾಯನಿಕ ಮುಕ್ತ: ಜೇನುನೊಣಗಳಿಗೆ ನೋವಾಗದಂತೆ ಮೃದುವಾದ ಬ್ರಷ್ ಬಳಸಿ, ಯಾವುದೇ ಕಠಿಣ ಹೊಗೆಯಿಲ್ಲದೆ ಜೇನನ್ನು ತೆಗೆಯಲಾಗುತ್ತದೆ.",
-    about_eco_p3: "ಪ್ಲಾಸ್ಟಿಕ್ ರಹಿತ ಗಾಜಿನ ಪ್ಯಾಕಿಂಗ್: ಮೈಕ್ರೋಪ್ಲಾಸ್ಟಿಕ್ ಹಾನಿ ತಡೆಯಲು ಸ್ವಚ್ಛ ಆಹಾರ ದರ್ಜೆಯ ಗಾಜಿನ ಸೀಸೆಗಳಲ್ಲಿ ಮಾತ್ರ ಶೇಖರಿಸಲಾಗುತ್ತದೆ.",
+    about_eco_p3: "ನೈರ್ಮಲ್ಯದ ಆಹಾರ-ದರ್ಜೆಯ ಪ್ಯಾಕಿಂಗ್: ಶುದ್ಧತೆಯನ್ನು ಕಾಪಾಡಲು ಸ್ವಚ್ಛ ಆಹಾರ ದರ್ಜೆಯ ಪ್ಯಾಕಿಂಗ್‌ನಲ್ಲಿ ಮಾತ್ರ ಶೇಖರಿಸಲಾಗುತ್ತದೆ.",
 
     // Yoga Page
     yoga_hero_badge: "ಲೈವ್ ಸಂವಾದಾತ್ಮಕ ಸಾಧನೆ • ಸೋಮವಾರದಿಂದ ಶುಕ್ರವಾರ",
@@ -613,7 +613,7 @@ export const UI_TRANSLATIONS = {
     honey_hero_badge: "100% ಕಚ್ಚಾ • ಶೀತ ವಿಧಾನ • ಪಶ್ಚಿಮ ಘಟ್ಟಗಳು",
     honey_hero_title: "ಪ್ರಕೃತಿಯ ಸುವರ್ಣ ಮಧು",
     honey_hero_tagline: "\"ಶುದ್ಧ ಜೇನುತುಪ್ಪ. ನೈಸರ್ಗಿಕ ಮಾಧುರ್ಯ. ಪ್ರಕೃತಿಯ ಕೊಡುಗೆ.\"",
-    honey_hero_desc: "ಪಶ್ಚಿಮ ಘಟ್ಟಗಳ ಔಷಧೀಯ ಕಾಡು ಹೂವುಗಳಿಂದ ನೇರವಾಗಿ ಪಡೆದ, ಬಿಸಿ ಮಾಡದ ನೈಸರ್ಗಿಕ ಕಚ್ಚಾ ಜೇನುತುಪ್ಪ. ಜೇನುನೊಣಗಳನ್ನು ಪ್ರೀತಿಸಿ, ಗಾಜಿನ ಸೀಸೆಯಲ್ಲಿ ಭದ್ರಪಡಿಸಲಾಗಿದೆ.",
+    honey_hero_desc: "ಪಶ್ಚಿಮ ಘಟ್ಟಗಳ ಔಷಧೀಯ ಕಾಡು ಹೂವುಗಳಿಂದ ನೇರವಾಗಿ ಪಡೆದ, ಬಿಸಿ ಮಾಡದ ನೈಸರ್ಗಿಕ ಕಚ್ಚಾ ಜೇನುತುಪ್ಪ. ಜೇನುನೊಣಗಳನ್ನು ಪ್ರೀತಿಸಿ, ತಾಜಾವಾಗಿ ಪ್ಯಾಕ್ ಮಾಡಲಾಗಿದೆ.",
     honey_btn_view_jars: "ಜೇನುತುಪ್ಪದ ಸೀಸೆಗಳು ಮತ್ತು ಬೆಲೆ ನೋಡಿ",
     honey_btn_order_wa: "ವಾಟ್ಸಾಪ್ ಮೂಲಕ ಆರ್ಡರ್ ಮಾಡಿ",
 
@@ -650,7 +650,7 @@ export const UI_TRANSLATIONS = {
     buy_hero_badge: "ವೇಗದ ಮನೆ ಬಾಗಿಲಿಗೆ ಡೆಲಿವರಿ • ಪಶ್ಚಿಮ ಘಟ್ಟಗಳ ಶುದ್ಧ ಜೇನು",
     buy_hero_title: "ಶುದ್ಧ ಕಚ್ಚಾ ಕಾಡು ಜೇನುತುಪ್ಪ ಖರೀದಿಸಿ",
     buy_hero_tagline: "\"ಶುದ್ಧ ಜೇನುತುಪ್ಪ. ನೈಸರ್ಗಿಕ ಮಾಧುರ್ಯ. ನಿಮ್ಮ ಮನೆ ಬಾಗಿಲಿಗೆ.\"",
-    buy_hero_desc: "250ಗ್ರಾಂ, 500ಗ್ರಾಂ ಅಥವಾ 1ಕೆಜಿ ಗಾಜಿನ ಸೀಸೆಗಳಲ್ಲಿ ಲಭ್ಯ. ಬಿಸಿ ಮಾಡದೆ ಶೀತ ವಿಧಾನದಲ್ಲಿ ತೆಗೆದು ತೀರ್ಥಹಳ್ಳಿಯಿಂದ ನೇರವಾಗಿ ರವಾನೆ.",
+    buy_hero_desc: "250ಗ್ರಾಂ, 500ಗ್ರಾಂ ಅಥವಾ 1ಕೆಜಿ ಪ್ಯಾಕ್‌ಗಳಲ್ಲಿ ಲಭ್ಯ. ಬಿಸಿ ಮಾಡದೆ ಶೀತ ವಿಧಾನದಲ್ಲಿ ತೆಗೆದು ತೀರ್ಥಹಳ್ಳಿಯಿಂದ ನೇರವಾಗಿ ರವಾನೆ.",
 
     // Contact Page
     contact_hero_badge: "ನಿಮ್ಮ ಆರೋಗ್ಯ ಮಾರ್ಗದರ್ಶನಕ್ಕೆ ನಾವಿದ್ದೇವೆ",
