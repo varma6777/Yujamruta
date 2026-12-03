@@ -11,7 +11,7 @@ export const BRAND_INFO = {
   amruthaMeaning: "AMRUTHA (ಅಮೃತ) means Honey — 100% pure raw nectar for health and natural longevity.",
   phone: "+91 98807 81965",
   rawPhone: "919880781965",
-  email: "yujamrutha.wellness@gmail.com",
+  email: "yujamrutha@gmail.com",
   address: "Kotikoppa, Araga Post, Thirthahalli Taluk, Shivamogga District, Karnataka – 577414",
   mapCoordinates: "13.6938° N, 75.2447° E (Thirthahalli, Western Ghats)",
   hours: "Monday – Saturday: 6:00 AM – 7:30 PM",
