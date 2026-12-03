@@ -41,8 +41,7 @@ export const INSTRUCTOR_PROFILE = {
   achievements: [
     { title: "YIC Completed", institution: "SVYASA Yoga University, Bengaluru", desc: "Trained under premier yogic masters with deep focus on classical Hatha yoga, yoga therapy, and therapeutic alignment." },
     { title: "All India Level Yoga Participant", institution: "National Yoga Championships", desc: "Showcased advanced asana mastery, artistic yoga, and deep pranayama control on national platforms." },
-    { title: "South Zone Level Yoga Participant", institution: "Inter-State Yogic Competitions", desc: "Distinguished competitor in artistic yoga, balancing postures, and yogic stamina." },
-    { title: "Western Ghats Nature Advocate", institution: "Yujamrutha Apiaries & Wellness", desc: "Pioneering the synthesis of daily yogic sadhana and 100% natural raw forest honey nutrition." }
+    { title: "South Zone Level Yoga Participant", institution: "Inter-State Yogic Competitions", desc: "Distinguished competitor in artistic yoga, balancing postures, and yogic stamina." }
   ],
   quote: "Yoga is not just touching your toes; it is about awakening the dormant energy within and aligning with nature's rhythm."
 };
