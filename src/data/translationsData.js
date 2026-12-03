@@ -5,8 +5,8 @@ export const YOGA_CLASS_DETAILS_KN = {
   timing: "ಬೆಳಗ್ಗೆ 6:30 – 7:30 (IST)",
   schedule: "ವಾರದಲ್ಲಿ 5 ದಿನಗಳು (ಸೋಮವಾರದಿಂದ ಶುಕ್ರವಾರ)",
   duration: "ಪ್ರತಿ ಅವಧಿ 1 ಗಂಟೆ",
-  registrationFee: "₹500 (ಒಮ್ಮೆಯ ಪ್ರವೇಶ ಶುಲ್ಕ)",
-  monthlyFee: "₹400 / ತಿಂಗಳು",
+  registrationFee: "₹1,000 (ಒಮ್ಮೆಯ ಪ್ರವೇಶ ಶುಲ್ಕ)",
+  monthlyFee: "₹600 / ತಿಂಗಳು",
   level: "ಆರಂಭಿಕರಿಂದ ಮುಂದುವರಿದ ಹಂತದವರೆಗೆ (ವೈಯಕ್ತಿಕ ಮಾರ್ಗದರ್ಶನ)",
   language: "ಕನ್ನಡ ಮತ್ತು ಇಂಗ್ಲಿಷ್ ಮಾಧ್ಯಮ"
 };

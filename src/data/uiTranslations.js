@@ -129,7 +129,7 @@ export const UI_TRANSLATIONS = {
     home_cta_title: "Begin Your Wellness Journey with Yujamrutha",
     home_cta_tagline: "\"Balance Your Body. Calm Your Mind. Transform Your Life.\"",
     home_cta_desc: "Whether you want to join our live morning online yoga batches or bring home pure forest honey from the Western Ghats, we are here to guide you.",
-    home_cta_btn_yoga: "Join Online Yoga (₹400/mo)",
+    home_cta_btn_yoga: "Join Online Yoga (₹600/mo)",
     home_cta_btn_wa: "Connect on WhatsApp",
 
     // About Us Page
@@ -157,7 +157,7 @@ export const UI_TRANSLATIONS = {
     about_vision_p2: "Revitalizing classical Indian wellness philosophies in a modern digital age.",
     about_mission_title: "Our Mission",
     about_mission_quote: "\"To provide accessible, high-standard yogic instruction and unadulterated raw forest honey harvested through sustainable, bee-friendly practices.\"",
-    about_mission_p1: "Delivering daily interactive live morning yoga batches at just ₹400/month.",
+    about_mission_p1: "Delivering daily interactive live morning yoga batches at just ₹600/month.",
     about_mission_p2: "Safeguarding Western Ghats bee colonies with cruelty-free, cold-extraction apiaries.",
 
     about_s3_badge: "3. Sacred Foundations",
@@ -489,7 +489,7 @@ export const UI_TRANSLATIONS = {
     home_cta_title: "ಯುಜಾಮೃತದೊಂದಿಗೆ ನಿಮ್ಮ ಆರೋಗ್ಯ ಪಯಣವನ್ನು ಇಂದೇ ಆರಂಭಿಸಿ",
     home_cta_tagline: "\"ದೇಹದ ಸಮತೋಲನ. ಮನಸ್ಸಿನ ಶಾಂತಿ. ಜೀವನದ ಪರಿವರ್ತನೆ.\"",
     home_cta_desc: "ಬೆಳಗಿನ ನೇರ ಆನ್‌ಲೈನ್ ಯೋಗ ತರಗತಿಗೆ ಸೇರಲು ಅಥವಾ ಪಶ್ಚಿಮ ಘಟ್ಟದ ಶುದ್ಧ ಕಾಡು ಜೇನುತುಪ್ಪವನ್ನು ಮನೆಗೆ ತರಿಸಲು, ನಾವು ನಿಮ್ಮೊಂದಿಗೆ ಸದಾ ಇರುತ್ತೇವೆ.",
-    home_cta_btn_yoga: "ಆನ್‌ಲೈನ್ ಯೋಗಕ್ಕೆ ಸೇರಿ (₹400/ತಿಂಗಳು)",
+    home_cta_btn_yoga: "ಆನ್‌ಲೈನ್ ಯೋಗಕ್ಕೆ ಸೇರಿ (₹600/ತಿಂಗಳು)",
     home_cta_btn_wa: "ವಾಟ್ಸಾಪ್‌ನಲ್ಲಿ ಸಂಪರ್ಕಿಸಿ",
 
     // About Us Page
@@ -517,7 +517,7 @@ export const UI_TRANSLATIONS = {
     about_vision_p2: "ಡಿಜಿಟಲ್ ಯುಗದಲ್ಲಿ ಭಾರತೀಯ ಸಾಂಪ್ರದಾಯಿಕ ಕ್ಷೇಮ ಪದ್ಧತಿಗಳನ್ನು ಮರುಜೀವಗೊಳಿಸುವುದು.",
     about_mission_title: "ನಮ್ಮ ಧ್ಯೇಯೋದ್ದೇಶ (Mission)",
     about_mission_quote: "\"ಎಲ್ಲರಿಗೂ ಕೈಗೆಟುಕುವ ದರದಲ್ಲಿ ಉತ್ತಮ ಗುಣಮಟ್ಟದ ಯೋಗ ಬೋಧನೆ ಮತ್ತು ಪರಿಸರ ಸ್ನೇಹಿ ಪದ್ಧತಿಯಲ್ಲಿ ತೆಗೆದ ಶುದ್ಧ ಕಾಡು ಜೇನುತುಪ್ಪವನ್ನು ಒದಗಿಸುವುದು.\"",
-    about_mission_p1: "ತಿಂಗಳಿಗೆ ಕೇವಲ ₹400 ಶುಲ್ಕದಲ್ಲಿ ಪ್ರತಿದಿನ ಬೆಳಗ್ಗೆ ಸಂವಾದಾತ್ಮಕ ನೇರ ಯೋಗ ತರಗತಿಗಳನ್ನು ನಡೆಸುವುದು.",
+    about_mission_p1: "ತಿಂಗಳಿಗೆ ಕೇವಲ ₹600 ಶುಲ್ಕದಲ್ಲಿ ಪ್ರತಿದಿನ ಬೆಳಗ್ಗೆ ಸಂವಾದಾತ್ಮಕ ನೇರ ಯೋಗ ತರಗತಿಗಳನ್ನು ನಡೆಸುವುದು.",
     about_mission_p2: "ಜೇನುನೊಣಗಳಿಗೆ ನೋವಾಗದಂತೆ, ಬಿಸಿ ಮಾಡದೆ ಶೀತ ವಿಧಾನದಲ್ಲಿ ತೆಗೆದ ಜೇನುತುಪ್ಪವನ್ನು ಮನೆ ಬಾಗಿಲಿಗೆ ತಲುಪಿಸುವುದು.",
 
     about_s3_badge: "3. ಮೂಲ ಮೌಲ್ಯಗಳು",

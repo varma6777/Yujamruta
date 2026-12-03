@@ -28,8 +28,8 @@ export const YOGA_CLASS_DETAILS = {
   timing: "6:30 AM – 7:30 AM (IST)",
   schedule: "5 Days a Week (Monday to Friday)",
   duration: "1 Hour per Session",
-  registrationFee: "₹500 (One-time Admission)",
-  monthlyFee: "₹400 / month",
+  registrationFee: "₹1,000 (One-time Admission)",
+  monthlyFee: "₹600 / month",
   level: "Beginner to Advanced (Personalized Guidance)",
   language: "Kannada, English & Hindi Support"
 };

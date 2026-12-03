@@ -1002,8 +1002,8 @@ _Namaste Master Abhinandan! I would like to join the upcoming batch._`;
                   <span>{isKn ? "ಬ್ಯಾಚ್: ಬೆಳಗ್ಗೆ 6:30 – 7:30 (ಸೋಮವಾರ – ಶುಕ್ರವಾರ)" : "Batch: 6:30 AM – 7:30 AM (Monday – Friday)"}</span>
                 </div>
                 <div className="flex items-center gap-3">
-                  <span className="text-stone-500">{isKn ? "ಪ್ರವೇಶ: ₹500" : "Reg: ₹500"}</span>
-                  <span className="font-bold text-forest-950 text-base">{isKn ? "ಮಾಸಿಕ ಶುಲ್ಕ: ₹400" : "Monthly Fee: ₹400"}</span>
+                  <span className="text-stone-500">{isKn ? "ಪ್ರವೇಶ: ₹1,000" : "Entrance: ₹1,000"}</span>
+                  <span className="font-bold text-forest-950 text-base">{isKn ? "ಮಾಸಿಕ ಶುಲ್ಕ: ₹600" : "Monthly Fee: ₹600"}</span>
                 </div>
               </div>
 

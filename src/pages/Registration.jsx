@@ -238,7 +238,7 @@ _Namaste Master Abhinandan! I would like to complete my admission for Yujamrutha
               <span>{isKn ? "ವಾರದಲ್ಲಿ 5 ದಿನಗಳು (ಸೋಮ – ಶುಕ್ರ)" : "5 Days / Week (Mon – Fri)"}</span>
             </div>
             <div className="px-3.5 py-1.5 rounded-full bg-honey text-forest-950 font-bold flex items-center gap-1.5 shadow-sm">
-              <span>{isKn ? "ಶುಲ್ಕ: ₹500 ಪ್ರವೇಶ + ₹400/ತಿಂಗಳು" : "Fee: ₹500 Reg + ₹400/month"}</span>
+              <span>{isKn ? "ಶುಲ್ಕ: ₹1,000 ಪ್ರವೇಶ + ₹600/ತಿಂಗಳು" : "Fee: ₹1,000 Entrance + ₹600/month"}</span>
             </div>
           </div>
 
