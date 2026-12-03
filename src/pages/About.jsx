@@ -352,9 +352,9 @@ export default function About() {
               <div className="relative rounded-3xl overflow-hidden border-2 border-honey/40 shadow-elevated bg-forest-950 w-full max-w-sm group">
                 <div className="p-2 sm:p-3 bg-forest-950 flex items-center justify-center">
                   <img
-                    src="/assets/images/abhinandhan-championship-full.jpg"
-                    alt="Master Abhinandan K K - All India Inter University Yogasana Championship 2024"
-                    className="w-full h-auto max-h-[480px] object-contain rounded-2xl block mx-auto transition-transform duration-300 group-hover:scale-102"
+                    src="/assets/images/abhinandhan-handstand-outdoor.jpg"
+                    alt="Master Abhinandan K K - Hand Balance & Yogic Practice in Nature"
+                    className="w-full h-[460px] object-cover object-center rounded-2xl block mx-auto transition-transform duration-300 group-hover:scale-102"
                     onError={(e) => {
                       e.currentTarget.src = "/assets/images/abhinandhan.jpg";
                     }}
