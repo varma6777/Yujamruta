@@ -377,14 +377,14 @@ _Namaste Master Abhinandan! I would like to join the upcoming batch._`;
             </div>
 
             {/* Monthly Fee */}
-            <div className="bg-gradient-to-br from-forest-900 to-forest-950 text-cream p-6 rounded-3xl border-2 border-honey/40 shadow-soft hover:shadow-elevated transition-all flex items-start gap-4">
+            <div className="bg-gradient-to-br from-forest to-forest-950 text-cream p-6 rounded-3xl border-2 border-honey/60 shadow-elevated hover:shadow-2xl transition-all flex items-start gap-4">
               <div className="w-12 h-12 rounded-xl bg-honey text-forest-950 flex items-center justify-center font-bold text-xl shrink-0 shadow-md">
                 ₹
               </div>
               <div>
-                <span className="text-[11px] uppercase text-honey font-bold tracking-wider">{t("yoga_detail_monthly_fee")}</span>
+                <span className="text-[11px] uppercase text-honey-light font-bold tracking-wider">{t("yoga_detail_monthly_fee")}</span>
                 <h4 className="font-heading text-xl font-bold text-white mt-0.5">{classDetails.monthlyFee}</h4>
-                <p className="text-xs text-cream/70 mt-1">{isKn ? "ಪ್ರತಿ ತರಗತಿಗೆ ಕೇವಲ ₹20. ಜೀವಮಾನದ ಪರಿಪೂರ್ಣ ಆರೋಗ್ಯ." : "Only ₹20 per class. Uncompromised lifelong health."}</p>
+                <p className="text-xs text-cream/85 mt-1">{isKn ? "ಪ್ರತಿ ತರಗತಿಗೆ ಕೇವಲ ₹30. ಜೀವಮಾನದ ಪರಿಪೂರ್ಣ ಆರೋಗ್ಯ." : "Only ₹30 per class. Uncompromised lifelong health."}</p>
               </div>
             </div>
 
