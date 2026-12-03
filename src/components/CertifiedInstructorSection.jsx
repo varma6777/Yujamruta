@@ -55,6 +55,25 @@ const DEFAULT_CERTIFICATES = [
     credentialTag: "Inter-University Level • Men's Yoga",
     issueDate: "Academic Year 2023–24",
     regNo: "Certificate No. 179"
+  },
+  {
+    id: "kuvempu-championship-2024-25",
+    title: "All India / Inter-University Yoga Certificate",
+    shortTitle: "KIIT Bhubaneswar Championship (2024–25)",
+    institution: "Kuvempu University – Directorate of Physical Education",
+    institutionBadge: "Directorate of Physical Education • Shivamogga",
+    image: "/assets/images/kuvempu-university-certificate-2024-25.jpg",
+    alt: "Kuvempu University Directorate of Physical Education - Yoga (Men) Inter-University Certificate 2024-25 for Abhinandan K K",
+    description: "Official university representation certificate for competing in Yoga (Men) at the Inter-University Championship held at KIIT, Bhubaneswar, Odisha.",
+    details: [
+      "Represented Kuvempu University in Yoga (Men) from Govt. First Grade College, Thirthahalli.",
+      "Participated in the tournament held at KIIT, Bhubaneswar, Odisha.",
+      "Competition dates: 24/12/2024 to 27/12/2024.",
+      "Academic year: 2024–25 (Issued: 10-05-2025)."
+    ],
+    credentialTag: "Inter-University Level • Men's Yoga",
+    issueDate: "Academic Year 2024–25",
+    regNo: "Certificate No. 24256"
   }
 ];
 
@@ -170,12 +189,12 @@ export default function CertifiedInstructorSection() {
           </p>
         </div>
 
-        {/* ===================== TWO HORIZONTAL CERTIFICATE CARDS ===================== */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 lg:gap-10 items-stretch">
+        {/* ===================== CERTIFICATE CARDS GRID ===================== */}
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 items-stretch">
           {certificates.map((cert, index) => (
             <div
               key={cert.id}
-              className="bg-forest-900/85 backdrop-blur-md rounded-2xl sm:rounded-3xl border-2 border-honey/35 hover:border-honey p-5 sm:p-8 shadow-elevated hover:shadow-2xl transition-all duration-300 flex flex-col justify-between group transform hover:-translate-y-1 relative overflow-hidden"
+              className="bg-forest-900/85 backdrop-blur-md rounded-2xl sm:rounded-3xl border-2 border-honey/35 hover:border-honey p-5 sm:p-6 lg:p-7 shadow-elevated hover:shadow-2xl transition-all duration-300 flex flex-col justify-between group transform hover:-translate-y-1 relative overflow-hidden"
             >
               <div className="absolute top-0 right-0 w-32 h-32 bg-gradient-to-bl from-honey/10 to-transparent rounded-bl-full pointer-events-none"></div>
 
@@ -192,7 +211,7 @@ export default function CertifiedInstructorSection() {
                 </div>
 
                 {/* Certificate Title */}
-                <h3 className="font-heading text-xl sm:text-2xl lg:text-3xl font-bold text-white group-hover:text-honey-light transition-colors mb-1.5 sm:mb-2 leading-tight">
+                <h3 className="font-heading text-xl sm:text-2xl font-bold text-white group-hover:text-honey-light transition-colors mb-1.5 sm:mb-2 leading-tight">
                   {cert.title}
                 </h3>
 
