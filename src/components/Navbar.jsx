@@ -66,8 +66,8 @@ export default function Navbar() {
     <>
       <header className={`sticky top-0 z-40 transition-all duration-300 ${
       scrolled 
-        ? "bg-forest/95 backdrop-blur-md shadow-elevated py-2 sm:py-2.5 border-b border-honey/20" 
-        : "bg-forest text-cream py-2.5 sm:py-3 border-b border-forest-800"
+        ? "bg-forest/95 backdrop-blur-md shadow-elevated border-b border-honey/20" 
+        : "bg-forest text-cream border-b border-forest-800"
     }`}>
       {/* Top announcement bar */}
       <div className="bg-forest-950/85 text-cream/80 text-[11px] sm:text-xs py-1 border-b border-white/5">
@@ -88,7 +88,9 @@ export default function Navbar() {
         </div>
       </div>
 
-      <nav className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 mt-1">
+      <nav className={`max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 transition-all duration-300 ${
+        scrolled ? "py-1.5 sm:py-2" : "py-2 sm:py-2.5"
+      }`}>
         <div className="flex items-center justify-between">
           {/* Logo on Left */}
           <Link to="/" className="flex items-center gap-2 sm:gap-3 group focus:outline-none">
