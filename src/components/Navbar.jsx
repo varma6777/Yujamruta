@@ -94,15 +94,14 @@ export default function Navbar() {
         <div className="flex items-center justify-between">
           {/* Logo on Left */}
           <Link to="/" className="flex items-center gap-2 sm:gap-3 group focus:outline-none">
-            {/* Traditional Leaf & Lotus Emblem */}
-            <div className="relative w-9 h-9 sm:w-11 sm:h-11 rounded-full bg-gradient-to-br from-honey to-honey-dark p-0.5 shadow-honey transition-transform group-hover:scale-105 shrink-0">
-              <div className="w-full h-full bg-forest rounded-full flex items-center justify-center overflow-hidden">
-                <svg className="w-6 h-6 sm:w-8 sm:h-8 text-honey" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M20 32C12 28 5 22 7 12C11 16 16 23 20 32Z" fill="currentColor" fillOpacity="0.85"/>
-                  <path d="M20 32C28 28 35 22 33 12C29 16 24 23 20 32Z" fill="currentColor" fillOpacity="0.85"/>
-                  <circle cx="20" cy="9" r="3.2" fill="#FFEAA8"/>
-                  <path d="M20 12C20 12 23.5 18 23.5 22C23.5 25 21.5 27 20 27C18.5 27 16.5 25 16.5 22C16.5 18 20 12 20 12Z" fill="#FFEAA8"/>
-                </svg>
+            {/* Official Yujamrutha Logo */}
+            <div className="relative w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-gradient-to-br from-honey to-honey-dark p-0.5 shadow-honey transition-transform group-hover:scale-105 shrink-0">
+              <div className="w-full h-full bg-white rounded-full flex items-center justify-center overflow-hidden p-0.5">
+                <img
+                  src="/assets/images/yujamrutha-logo.jpg"
+                  alt="Yujamrutha Logo"
+                  className="w-full h-full object-contain rounded-full"
+                />
               </div>
             </div>
 
@@ -181,12 +180,12 @@ export default function Navbar() {
               {/* Drawer Top Header */}
               <div className="flex items-center justify-between pb-4 border-b border-forest-800">
                 <div className="flex items-center gap-2.5">
-                  <div className="w-9 h-9 rounded-full bg-honey/20 border border-honey/40 flex items-center justify-center p-1">
-                    <svg className="w-full h-full text-honey" viewBox="0 0 40 40" fill="none">
-                      <path d="M20 32C12 28 5 22 7 12C11 16 16 23 20 32Z" fill="currentColor"/>
-                      <path d="M20 32C28 28 35 22 33 12C29 16 24 23 20 32Z" fill="currentColor"/>
-                      <circle cx="20" cy="9" r="3.2" fill="#FFEAA8"/>
-                    </svg>
+                  <div className="w-10 h-10 rounded-full bg-white border-2 border-honey/60 flex items-center justify-center overflow-hidden p-0.5 shrink-0">
+                    <img
+                      src="/assets/images/yujamrutha-logo.jpg"
+                      alt="Yujamrutha Logo"
+                      className="w-full h-full object-contain rounded-full"
+                    />
                   </div>
                   <div>
                     <h3 className="font-heading font-bold text-lg text-white">YUJAMRUTHA</h3>

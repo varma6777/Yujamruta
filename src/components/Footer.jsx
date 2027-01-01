@@ -62,13 +62,12 @@ export default function Footer() {
           {/* Col 1: Brand Info & Philosophy */}
           <div className="space-y-4">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-full bg-honey/20 border border-honey/40 flex items-center justify-center p-1.5 shadow-honey">
-                <svg className="w-full h-full text-honey" width="32" height="32" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
-                  <path d="M20 32C12 28 5 22 7 12C11 16 16 23 20 32Z" fill="currentColor"/>
-                  <path d="M20 32C28 28 35 22 33 12C29 16 24 23 20 32Z" fill="currentColor"/>
-                  <circle cx="20" cy="9" r="3.2" fill="#FFEAA8"/>
-                  <path d="M20 12C20 12 23.5 18 23.5 22C23.5 25 21.5 27 20 27C18.5 27 16.5 25 16.5 22C16.5 18 20 12 20 12Z" fill="#FFEAA8"/>
-                </svg>
+              <div className="w-11 h-11 rounded-full bg-white border-2 border-honey/60 flex items-center justify-center overflow-hidden p-0.5 shadow-honey shrink-0">
+                <img
+                  src="/assets/images/yujamrutha-logo.jpg"
+                  alt="Yujamrutha Logo"
+                  className="w-full h-full object-contain rounded-full"
+                />
               </div>
               <div>
                 <h3 className="font-heading text-2xl font-bold tracking-wider text-white">
